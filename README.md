@@ -54,6 +54,7 @@ Whether you're new to NLP or looking to master Hugging Face libraries, this repo
   - [🧬 Classical NLP Algorithms](#-classical-nlp-algorithms)
   - [🔧 LLM Fine‑Tuning](#-llm-finetuning)
   - [🗂️ Inputs & Outputs](#️-inputs--outputs)
+  - [🎓 Certification](#️-certification)
   - [📜 License](#-license)
 
 ---
@@ -270,7 +271,21 @@ These notebooks leverage the `Inputs/` folder for datasets and store fine‑tune
 When running notebooks, ensure that the paths to `Inputs/` and `Outputs/` are correctly set. Most notebooks are configured to use relative paths.
 
 ---
+## 🎓 Certification
 
+<p align="center">
+  <img 
+    src="https://certificates.simplicdn.net/share/9827116_7393693_1770727278249.png" 
+    alt="NLP and Text Mining Tutorial Certificate" 
+    width="600"
+    style="border: 2px solid #ddd; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);"
+  />
+</p>
+
+<p align="center"><i>NLP and Text Mining Tutorial Certificate</i></p>
+
+
+---
 ## 📜 License
 
 This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details.
