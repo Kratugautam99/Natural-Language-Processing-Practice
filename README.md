@@ -1,4 +1,4 @@
-# 🧠 Natural Language Processing Practice
+# 🆎 Natural Language Processing Practice
 
 | ![Reasoning Models Architecture](HF-LLM-Course-Notes/12\)%20Building%20Reasoning%20Models/img/1.png) |
 |:--:|
