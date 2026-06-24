@@ -129,7 +129,7 @@ Natural-Language-Processing-Practice/
 ├── .gitignore
 ├── environment.yml                   # Conda environment
 ├── requirements.txt                  # pip dependencies
-└── README.md
+└── README.md                         # This File
 ```
 
 ---
