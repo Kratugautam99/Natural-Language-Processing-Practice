@@ -39,22 +39,10 @@ Whether you're new to NLP or looking to master Hugging Face libraries, this repo
   - [🏗️ Repository Structure](#️-repository-structure)
   - [🚀 Setup](#-setup)
   - [📖 Course Chapters](#-course-chapters)
-    - [Chapter 1: NLP and LLM Introduction](#chapter-1-nlp-and-llm-introduction)
-    - [Chapter 2: 🤗 Transformers Library](#chapter-2--transformers-library)
-    - [Chapter 3: Fine‑Tuning Pretrained Models](#chapter-3-finetuning-pretrained-models)
-    - [Chapter 4: Sharing and Using Pretrained Models](#chapter-4-sharing-and-using-pretrained-models)
-    - [Chapter 5: 🤗 Datasets Library](#chapter-5--datasets-library)
-    - [Chapter 6: 🤗 Tokenizers Library](#chapter-6--tokenizers-library)
-    - [Chapter 7: Classical NLP Tasks](#chapter-7-classical-nlp-tasks)
-    - [Chapter 8: Forum Management](#chapter-8-forum-management)
-    - [Chapter 9: 🤗 Gradio Library](#chapter-9--gradio-library)
-    - [Chapter 10: 🤗 Argilla Library](#chapter-10--argilla-library)
-    - [Chapter 11: Fine‑Tuning LLMs](#chapter-11-finetuning-llms)
-    - [Chapter 12: Building Reasoning Models](#chapter-12-building-reasoning-models)
   - [🧬 Classical NLP Algorithms](#-classical-nlp-algorithms)
   - [🔧 LLM Fine‑Tuning](#-llm-finetuning)
   - [🗂️ Inputs & Outputs](#️-inputs--outputs)
-  - [🎓 Certification](#️-certification)
+  - [🎓 Certification](#-certification)
   - [📜 License](#-license)
 
 ---
@@ -191,42 +179,49 @@ Each chapter is split into **Notebooks** (code) and **Notes** (theory/diagrams).
 | **11** | Fine‑Tuning LLMs | ![Ch11](Demo/chp11.jpeg) |
 | **12** | Building Reasoning Models | ![Ch12](Demo/chp12.jpg) |
 
-### Chapter 1: NLP and LLM Introduction
-Foundational concepts: what is NLP, evolution from rule‑based to LLMs, overview of the Hugging Face ecosystem.
+### 🟢 Phase 1: Foundations & Model Development
 
-### Chapter 2: 🤗 Transformers Library
-Introduction to the `transformers` library – pipelines, model hubs, and using pretrained models for inference.
+| Chapter | Topic | Key Concepts |
+|:---:|---|---|
+| **01** | 🧠 **Introduction to NLP & LLMs** | NLP fundamentals, evolution from rule-based systems to LLMs, Hugging Face ecosystem |
+| **02** | 🤗 **Transformers Library** | Pipelines, Model Hub, pretrained models, inference |
+| **03** | ⚙️ **Fine-Tuning Pretrained Models** | Trainer API, custom training loops, adapting models to datasets |
 
-### Chapter 3: Fine‑Tuning Pretrained Models
-How to adapt a pretrained model to your own data using the `Trainer` API and custom training loops.
+---
 
-### Chapter 4: Sharing and Using Pretrained Models
-Pushing models to the Hugging Face Hub, versioning, and using models from the community.
+### 🔵 Phase 2: Hugging Face Ecosystem & NLP Tasks
 
-### Chapter 5: 🤗 Datasets Library
-Efficient data loading, preprocessing, and streaming with `datasets`. Covers map, filter, and interleaving.
+| Chapter | Topic | Key Concepts |
+|:---:|---|---|
+| **04** | 🌐 **Sharing & Using Pretrained Models** | Hugging Face Hub, model publishing, versioning, community models |
+| **05** | 🤗 **Datasets Library** | Data loading, preprocessing, streaming, mapping, filtering, interleaving |
+| **06** | 🤗 **Tokenizers Library** | Tokenization techniques, custom tokenizer training, model integration |
+| **07** | 📝 **Classical NLP Tasks** | Named Entity Recognition (NER), POS tagging, text classification |
 
-### Chapter 6: 🤗 Tokenizers Library
-Deep dive into tokenization – building a tokenizer from scratch, training on custom data, and integration with models.
+---
 
-### Chapter 7: Classical NLP Tasks
-Revisiting classic problems (NER, POS tagging, text classification) using both traditional and transformer‑based approaches.
+### 🟣 Phase 3: Practical Applications & Interactive Tools
 
-### Chapter 8: Forum Management
-Practical project: building a system to manage forum posts – spam detection, topic modeling, and user engagement.
+| Chapter | Topic | Key Concepts |
+|:---:|---|---|
+| **08** | 💬 **Forum Management** | Spam detection, topic modeling, user engagement analysis |
+| **09** | 🤗 **Gradio Library** | Interactive NLP demos, UI development, web application deployment |
+| **10** | 🤗 **Argilla Library** | Data annotation, dataset curation, training data quality |
 
-### Chapter 9: 🤗 Gradio Library
-Creating interactive demos for NLP models with Gradio, deploying as web apps.
+---
 
-### Chapter 10: 🤗 Argilla Library
-Data annotation and curation with Argilla – building high‑quality datasets for training.
+### 🔴 Phase 4: Advanced LLM Development & Reasoning
 
-### Chapter 11: Fine‑Tuning LLMs
-Advanced fine‑tuning of large language models using PEFT (LoRA, QLoRA) and the `trl` library.
+| Chapter | Topic | Key Concepts |
+|:---:|---|---|
+| **11** | 🚀 **Fine-Tuning Large Language Models** | PEFT, LoRA, QLoRA, TRL library |
+| **12** | 🧩 **Building Reasoning Models** | Chain-of-thought prompting, tool use, multi-step inference |
 
-### Chapter 12: Building Reasoning Models
-Techniques for enabling models to reason, including chain‑of‑thought prompting, tool use, and multi‑step inference.
+---
 
+### 🎯 Learning Progression
+
+**Foundations** → **Transformers & Data** → **Real-World Applications** → **Advanced LLMs**
 ---
 
 ## 🧬 Classical NLP Algorithms
@@ -271,6 +266,7 @@ These notebooks leverage the `Inputs/` folder for datasets and store fine‑tune
 When running notebooks, ensure that the paths to `Inputs/` and `Outputs/` are correctly set. Most notebooks are configured to use relative paths.
 
 ---
+
 ## 🎓 Certification
 
 <p align="center">
