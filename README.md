@@ -271,7 +271,7 @@ When running notebooks, ensure that the paths to `Inputs/` and `Outputs/` are co
 
 <p align="center">
   <img 
-    src="https://certificates.simplicdn.net/share/9827116_7393693_1770727278249.png" 
+    src="https://github.com/Kratugautam99/Wisdom-Primary-Repo/blob/main/Certifications/Images/Natural_Language_Processing_and_Text_Mining.jpg" 
     alt="NLP and Text Mining Tutorial Certificate" 
     width="600"
     style="border: 2px solid #ddd; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);"
